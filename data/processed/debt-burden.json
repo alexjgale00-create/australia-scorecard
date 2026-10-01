@@ -6,7 +6,7 @@
     "seriesId": "WS_TC (Total Credit), borrower sectors H+G summed",
     "seriesName": "Credit to households & NPISHs + credit to general government, % of GDP",
     "url": "https://data.bis.org/topics/TOTAL_CREDIT",
-    "retrievedAt": "2026-09-01T08:24:38.261Z",
+    "retrievedAt": "2026-10-01T09:52:07.254Z",
     "note": "Sum of two BIS Total Credit series — household & NPISH debt, and general government debt, both % of GDP, market value, adjusted for breaks — year-end (Q4) snapshots only. No data available for: New Zealand.",
     "missingCountries": [
       {
@@ -15,8 +15,8 @@
         "reason": "BIS publishes this country's household debt at market value, but its general government debt only at nominal value — not the market-value basis used for the other countries in this comparison, so we don't mix bases to fill the gap."
       }
     ],
-    "scheduledRefreshCount": 2,
-    "lastScheduledRefreshAt": "2026-09-01T08:24:38.261Z"
+    "scheduledRefreshCount": 3,
+    "lastScheduledRefreshAt": "2026-10-01T09:52:07.254Z"
   },
   "countries": {
     "AUS": {
@@ -172,7 +172,7 @@
         },
         {
           "year": 2025,
-          "value": 164.7
+          "value": 164.6
         }
       ]
     },
@@ -321,7 +321,7 @@
         },
         {
           "year": 2025,
-          "value": 196.7
+          "value": 196.5
         }
       ]
     },
@@ -703,11 +703,11 @@
         },
         {
           "year": 2021,
-          "value": 141.3
+          "value": 141.1
         },
         {
           "year": 2022,
-          "value": 138.8
+          "value": 138.5
         },
         {
           "year": 2023,
@@ -715,11 +715,11 @@
         },
         {
           "year": 2024,
-          "value": 133.2
+          "value": 132.8
         },
         {
           "year": 2025,
-          "value": 134.3
+          "value": 133.5
         }
       ]
     },
@@ -728,15 +728,15 @@
       "series": [
         {
           "year": 1998,
-          "value": 155.3
+          "value": 155.2
         },
         {
           "year": 1999,
-          "value": 152.9
+          "value": 152.8
         },
         {
           "year": 2000,
-          "value": 149.4
+          "value": 149.3
         },
         {
           "year": 2001,
@@ -748,11 +748,11 @@
         },
         {
           "year": 2003,
-          "value": 160
+          "value": 159.9
         },
         {
           "year": 2004,
-          "value": 164.8
+          "value": 164.7
         },
         {
           "year": 2005,
@@ -760,23 +760,23 @@
         },
         {
           "year": 2006,
-          "value": 162.4
+          "value": 162.5
         },
         {
           "year": 2007,
-          "value": 159.6
+          "value": 159.8
         },
         {
           "year": 2008,
-          "value": 173.5
+          "value": 173.7
         },
         {
           "year": 2009,
-          "value": 184.1
+          "value": 184.2
         },
         {
           "year": 2010,
-          "value": 188.8
+          "value": 188.9
         },
         {
           "year": 2011,
@@ -784,19 +784,19 @@
         },
         {
           "year": 2012,
-          "value": 198.5
+          "value": 198.6
         },
         {
           "year": 2013,
-          "value": 194.5
+          "value": 194.6
         },
         {
           "year": 2014,
-          "value": 196.6
+          "value": 196.7
         },
         {
           "year": 2015,
-          "value": 190.7
+          "value": 190.8
         },
         {
           "year": 2016,
@@ -804,39 +804,39 @@
         },
         {
           "year": 2017,
-          "value": 178.7
+          "value": 178.8
         },
         {
           "year": 2018,
-          "value": 171.3
+          "value": 171.4
         },
         {
           "year": 2019,
-          "value": 164.6
+          "value": 164.8
         },
         {
           "year": 2020,
-          "value": 176.3
+          "value": 176.5
         },
         {
           "year": 2021,
-          "value": 166.1
+          "value": 166.2
         },
         {
           "year": 2022,
-          "value": 147.5
+          "value": 147.6
         },
         {
           "year": 2023,
-          "value": 141.6
+          "value": 141.4
         },
         {
           "year": 2024,
-          "value": 136.2
+          "value": 136.9
         },
         {
           "year": 2025,
-          "value": 135.6
+          "value": 136.5
         }
       ]
     },
@@ -1113,11 +1113,11 @@
         },
         {
           "year": 2014,
-          "value": 179.1
+          "value": 179.2
         },
         {
           "year": 2015,
-          "value": 176.5
+          "value": 176.6
         },
         {
           "year": 2016,
@@ -1157,7 +1157,7 @@
         },
         {
           "year": 2025,
-          "value": 179.1
+          "value": 179
         }
       ]
     },
@@ -1178,7 +1178,7 @@
         },
         {
           "year": 2001,
-          "value": 128.6
+          "value": 128.7
         },
         {
           "year": 2002,
@@ -1190,11 +1190,11 @@
         },
         {
           "year": 2004,
-          "value": 136
+          "value": 136.1
         },
         {
           "year": 2005,
-          "value": 137.2
+          "value": 137.3
         },
         {
           "year": 2006,
@@ -1218,63 +1218,63 @@
         },
         {
           "year": 2011,
-          "value": 139.5
+          "value": 139.6
         },
         {
           "year": 2012,
-          "value": 141
+          "value": 140.9
         },
         {
           "year": 2013,
-          "value": 135.4
+          "value": 135.2
         },
         {
           "year": 2014,
-          "value": 133.8
-        },
-        {
-          "year": 2015,
-          "value": 129.3
-        },
-        {
-          "year": 2016,
-          "value": 126.6
-        },
-        {
-          "year": 2017,
-          "value": 120.5
-        },
-        {
-          "year": 2018,
-          "value": 117.1
-        },
-        {
-          "year": 2019,
-          "value": 116.7
-        },
-        {
-          "year": 2020,
           "value": 133.6
         },
         {
+          "year": 2015,
+          "value": 129.1
+        },
+        {
+          "year": 2016,
+          "value": 126.2
+        },
+        {
+          "year": 2017,
+          "value": 120
+        },
+        {
+          "year": 2018,
+          "value": 116.5
+        },
+        {
+          "year": 2019,
+          "value": 116
+        },
+        {
+          "year": 2020,
+          "value": 132.5
+        },
+        {
           "year": 2021,
-          "value": 130.1
+          "value": 129.1
         },
         {
           "year": 2022,
-          "value": 113.3
+          "value": 112.7
         },
         {
           "year": 2023,
-          "value": 110
+          "value": 109.1
         },
         {
           "year": 2024,
-          "value": 108.6
+          "value": 107.2
         },
         {
           "year": 2025,
-          "value": 107.8
+          "value": 106.4
         }
       ]
     },
@@ -1323,79 +1323,79 @@
         },
         {
           "year": 2007,
-          "value": 201.7
+          "value": 201.5
         },
         {
           "year": 2008,
-          "value": 206.5
+          "value": 206.3
         },
         {
           "year": 2009,
-          "value": 228.9
+          "value": 228.6
         },
         {
           "year": 2010,
-          "value": 233.8
+          "value": 233.6
         },
         {
           "year": 2011,
-          "value": 247.8
+          "value": 247.6
         },
         {
           "year": 2012,
-          "value": 253.9
+          "value": 253.8
         },
         {
           "year": 2013,
-          "value": 258.7
+          "value": 258.6
         },
         {
           "year": 2014,
-          "value": 264.8
+          "value": 264.6
         },
         {
           "year": 2015,
-          "value": 260
+          "value": 259.8
         },
         {
           "year": 2016,
-          "value": 265.8
-        },
-        {
-          "year": 2017,
           "value": 265.7
         },
         {
+          "year": 2017,
+          "value": 265.6
+        },
+        {
           "year": 2018,
-          "value": 267.8
+          "value": 267.7
         },
         {
           "year": 2019,
-          "value": 272.6
+          "value": 272.4
         },
         {
           "year": 2020,
-          "value": 296.9
+          "value": 296.8
         },
         {
           "year": 2021,
-          "value": 287
+          "value": 286.8
         },
         {
           "year": 2022,
-          "value": 281.8
+          "value": 281.6
         },
         {
           "year": 2023,
-          "value": 271.8
+          "value": 271.2
         },
         {
           "year": 2024,
-          "value": 259.1
+          "value": 257.8
         },
         {
           "year": 2025,
-          "value": 239.9
+          "value": 238.5
         }
       ]
     }

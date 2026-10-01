@@ -6,11 +6,11 @@
     "seriesId": "ECI",
     "seriesName": "Economic Complexity Index",
     "url": "https://atlas.hks.harvard.edu/api/graphql",
-    "retrievedAt": "2026-09-01T08:24:49.865Z",
+    "retrievedAt": "2026-10-01T09:52:13.240Z",
     "note": "Live data: automated fetch of the Economic Complexity Index via the Atlas's public GraphQL API.",
     "missingCountries": [],
-    "scheduledRefreshCount": 2,
-    "lastScheduledRefreshAt": "2026-09-01T08:24:49.865Z"
+    "scheduledRefreshCount": 3,
+    "lastScheduledRefreshAt": "2026-10-01T09:52:13.241Z"
   },
   "countries": {
     "AUS": {
