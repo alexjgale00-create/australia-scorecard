@@ -6,11 +6,11 @@
     "seriesId": "NE.EXP.GNFS.CD",
     "seriesName": "Exports of goods and services, share of world total (derived: country ÷ WLD aggregate)",
     "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.CD",
-    "retrievedAt": "2026-10-01T09:52:06.534Z",
+    "retrievedAt": "2026-11-01T10:12:24.963Z",
     "note": "Derived: each country's NE.EXP.GNFS.CD divided by the World Bank's WLD (world total) aggregate for the same indicator, for years where both are published.",
     "missingCountries": [],
-    "scheduledRefreshCount": 2,
-    "lastScheduledRefreshAt": "2026-10-01T09:52:06.535Z"
+    "scheduledRefreshCount": 3,
+    "lastScheduledRefreshAt": "2026-11-01T10:12:24.964Z"
   },
   "countries": {
     "AUS": {

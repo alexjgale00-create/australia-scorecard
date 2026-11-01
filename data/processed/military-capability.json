@@ -6,11 +6,11 @@
     "seriesId": "MILEX_GDP_SHARE",
     "seriesName": "Military expenditure, share of GDP",
     "url": "https://www.sipri.org/sites/default/files/SIPRI-Milex-data-1949-2025_v1.2.xlsx",
-    "retrievedAt": "2026-10-01T09:52:12.405Z",
+    "retrievedAt": "2026-11-01T10:12:31.325Z",
     "note": "Live data: automated fetch of SIPRI's published Military Expenditure Database (.xlsx), \"Share of GDP\" sheet, converted from fraction to percentage.",
     "missingCountries": [],
-    "scheduledRefreshCount": 3,
-    "lastScheduledRefreshAt": "2026-10-01T09:52:12.405Z"
+    "scheduledRefreshCount": 4,
+    "lastScheduledRefreshAt": "2026-11-01T10:12:31.325Z"
   },
   "countries": {
     "AUS": {

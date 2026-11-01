@@ -6,11 +6,11 @@
     "seriesId": "GB.XPD.RSDV.GD.ZS",
     "seriesName": "Research and development expenditure (% of GDP)",
     "url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
-    "retrievedAt": "2026-10-01T09:52:05.052Z",
+    "retrievedAt": "2026-11-01T10:12:23.277Z",
     "note": "Live data from World Bank, all 9 peer countries.",
     "missingCountries": [],
-    "scheduledRefreshCount": 2,
-    "lastScheduledRefreshAt": "2026-10-01T09:52:05.052Z"
+    "scheduledRefreshCount": 3,
+    "lastScheduledRefreshAt": "2026-11-01T10:12:23.277Z"
   },
   "countries": {
     "AUS": {

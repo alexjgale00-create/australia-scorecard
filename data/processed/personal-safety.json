@@ -6,11 +6,11 @@
     "seriesId": "VC.IHR.PSRC.P5",
     "seriesName": "Intentional homicides (per 100,000 people)",
     "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
-    "retrievedAt": "2026-10-01T09:52:24.895Z",
+    "retrievedAt": "2026-11-01T10:13:25.247Z",
     "note": "Live data from UNODC, via World Bank, all 9 peer countries.",
     "missingCountries": [],
-    "scheduledRefreshCount": 2,
-    "lastScheduledRefreshAt": "2026-10-01T09:52:24.895Z"
+    "scheduledRefreshCount": 3,
+    "lastScheduledRefreshAt": "2026-11-01T10:13:25.248Z"
   },
   "countries": {
     "AUS": {

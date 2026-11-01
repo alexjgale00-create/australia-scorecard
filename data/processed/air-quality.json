@@ -6,11 +6,11 @@
     "seriesId": "EN.ATM.PM25.MC.M3",
     "seriesName": "PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)",
     "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
-    "retrievedAt": "2026-10-01T09:52:25.235Z",
+    "retrievedAt": "2026-11-01T10:13:25.555Z",
     "note": "Live data from World Bank (IHME Global Burden of Disease), all 9 peer countries.",
     "missingCountries": [],
-    "scheduledRefreshCount": 2,
-    "lastScheduledRefreshAt": "2026-10-01T09:52:25.236Z"
+    "scheduledRefreshCount": 3,
+    "lastScheduledRefreshAt": "2026-11-01T10:13:25.555Z"
   },
   "countries": {
     "AUS": {
