@@ -6,11 +6,11 @@
     "seriesId": "NY.GDP.PCAP.PP.KD",
     "seriesName": "GDP per capita, PPP (constant 2021 international $)",
     "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
-    "retrievedAt": "2026-11-01T10:12:22.997Z",
+    "retrievedAt": "2026-12-01T20:36:56.537Z",
     "note": "Live data from World Bank, all 9 peer countries.",
     "missingCountries": [],
-    "scheduledRefreshCount": 3,
-    "lastScheduledRefreshAt": "2026-11-01T10:12:22.998Z"
+    "scheduledRefreshCount": 4,
+    "lastScheduledRefreshAt": "2026-12-01T20:36:56.538Z"
   },
   "countries": {
     "AUS": {

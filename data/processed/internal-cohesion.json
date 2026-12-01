@@ -6,11 +6,11 @@
     "seriesId": "v2cacamps",
     "seriesName": "Political polarization",
     "url": "https://ourworldindata.org/grapher/political-polarization-score",
-    "retrievedAt": "2026-11-01T10:12:44.970Z",
+    "retrievedAt": "2026-12-01T20:38:57.240Z",
     "note": "Full source chain: V-Dem (2026) – processed by Our World in Data. “Political polarization score – V-Dem” [dataset]. V-Dem, “Democracy report v16” [original data]. — fetched via OWID's grapher CSV export (https://ourworldindata.org/grapher/political-polarization-score), not directly from V-Dem (V-Dem's own dataset download is registration-gated; see CLAUDE.md). OWID last updated this indicator 2026-03-17. OWID's next scheduled refresh of this indicator is due 2027-03-17.",
     "missingCountries": [],
-    "scheduledRefreshCount": 4,
-    "lastScheduledRefreshAt": "2026-11-01T10:12:44.970Z"
+    "scheduledRefreshCount": 5,
+    "lastScheduledRefreshAt": "2026-12-01T20:38:57.240Z"
   },
   "countries": {
     "AUS": {

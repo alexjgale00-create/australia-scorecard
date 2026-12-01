@@ -6,11 +6,11 @@
     "seriesId": "SP.DYN.LE00.IN",
     "seriesName": "Life expectancy at birth, total (years)",
     "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
-    "retrievedAt": "2026-10-01T09:52:24.477Z",
+    "retrievedAt": "2026-12-01T20:39:20.755Z",
     "note": "Live data from World Bank, all 9 peer countries.",
     "missingCountries": [],
-    "scheduledRefreshCount": 2,
-    "lastScheduledRefreshAt": "2026-10-01T09:52:24.477Z"
+    "scheduledRefreshCount": 3,
+    "lastScheduledRefreshAt": "2026-12-01T20:39:20.755Z"
   },
   "countries": {
     "AUS": {
